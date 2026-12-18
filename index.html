@@ -1,0 +1,24 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aditya Kulkarni · Software engineer & theatre artist</title><link rel="stylesheet" href="/style.css">
+<header><a class="logo" href="/" aria-label="Aditya Kulkarni home">AK<span>.</span></a>
+<nav><a href="/#projects">Projects</a><a href="/professional-info">Work</a><a href="/theatre">Theatre</a><a href="/#writing">Writing</a></nav></header>
+<main>
+<section class="hero"><div><label>San Francisco Bay Area</label>
+<h1>Aditya<br>Kulkarni<span>.</span></h1>
+<p>I’m a software engineer working on large-scale data infrastructure. Offstage and on, I write, direct and act with Bay Area theatre groups.</p>
+<a class="email" href="mailto:aditya.kulkarni@alumni.cmu.edu">Get in touch ↗</a></div>
+<img src="/images/home.jpg" alt="Aditya Kulkarni outdoors"></section>
+<section id="projects"><h2>Side projects</h2>{% for project in site.projects %}
+<a class="card" href="{{ project.url }}"><div>
+<h3>{{ project.title | escape }}</h3>
+{{ project.description | escape }}<strong>Open project ↗</strong>
+<small>{{ project.note | escape }}</small></div>
+{% if project.art %}{% include swara.svg %}{% endif %}
+</a>
+{% endfor %}</section>
+<section id="writing"><h2>Work &amp; writing</h2><a href="/professional-info">Professional experience <span>↗</span></a><a href="/academics">Academics <span>↗</span></a><a href="/theatre">Theatre <span>↗</span></a><a href="/cerebral_fodder">Cerebral Fodder <span>↗</span></a><a href="/niramay">निरामय <span>↗</span></a></section></main>
+<footer><a href="/">Aditya Kulkarni</a><nav><a href="https://www.linkedin.com/in/adityadkulkarni">LinkedIn</a><a href="https://twitter.com/adi2188">Twitter</a><a href="https://flickr.com/photos/aditya-d-kulkarni/">Flickr</a><a href="https://facebook.com/aditya.d.kulkarni">Facebook</a></nav></footer></html>

@@ -1,0 +1,6 @@
+title: Aditya Kulkarni
+collections:
+  projects:
+    output: true
+    permalink: /:name/
+exclude: [README.md, site]
