@@ -44,3 +44,7 @@ nav{font-size:13px}.logo{font-size:28px}
 footer{flex-direction:column;gap:14px}h2{font-size:36px}
 }
 .reading h2+p{color:#865438;margin-top:-16px}.reading li{margin-top:9px}.reading strong{font-size:inherit}
+.theatre-years{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:flex-start;font-weight:bold;margin:28px 0}
+.reading [id]{scroll-margin-top:24px}
+.reading article>a{font-size:16px;font-weight:bold}
+#earlier{border-top:1px solid #d7d8ce;padding-top:32px;color:#865438}
