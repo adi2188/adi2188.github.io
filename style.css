@@ -1,20 +1,21 @@
 *{box-sizing:border-box}
-body{margin:auto;width:min(88%,1080px);background:#faf8f2;color:#172f2b;font:17px/1.6 Arial,sans-serif}
+body{margin:auto;width:min(88%,1080px);background:#fff;color:#172f2b;font:17px/1.6 "Helvetica Neue",Helvetica,Arial,sans-serif}
 a{color:inherit;text-underline-offset:5px}
 a:hover{color:#b44b28}
 header,footer,nav,.hero,.card,#writing a{display:flex;align-items:center;justify-content:space-between}
 header,footer{padding:20px 0;border-bottom:1px solid #d7d8ce}
 nav{gap:clamp(13px,3vw,42px);font-size:15px}
 header a,footer a,.card,#writing a{text-decoration:none}
-.logo{font:bold 36px Georgia;letter-spacing:-3px}
+.logo{font-size:36px;font-weight:700;letter-spacing:-.065em}
 span{color:#c9542a}
+.logo span{display:inline-block;width:.19em;height:.19em;margin-left:.055em;border-radius:50%;background:#0284c7;color:transparent;overflow:hidden;vertical-align:baseline}
 .hero{padding:64px 0 74px;gap:6%}
 .hero img{width:40%;aspect-ratio:1;object-fit:cover;object-position:59% center;border-radius:50% 50% 12px 12px}
-label{font:bold 12px monospace;text-transform:uppercase;letter-spacing:1.6px}
+label{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.6px}
 label:before{content:"";display:inline-block;background:#c9542a;border-radius:50%;width:9px;height:9px;margin-right:10px}
-h1,h2,h3,#writing a{font:normal 42px/1.06 Georgia,serif;letter-spacing:-.04em}
+h1,h2,h3,#writing a{font-size:42px;font-weight:500;line-height:1.1;letter-spacing:-.04em}
 h1{font-size:clamp(50px,7vw,90px);margin:20px 0}
-.hero h1{font-size:clamp(74px,9vw,122px);line-height:.88}
+.hero h1{font-size:clamp(74px,9vw,122px);font-weight:600;letter-spacing:-.065em;line-height:.96}
 .hero p{max-width:485px;color:#45534f;margin:26px 0 18px;font-size:18px}
 .email,strong{font-weight:bold;font-size:15px}
 #projects,#writing,footer{border-top:1px solid #d7d8ce}
