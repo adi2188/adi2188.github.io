@@ -47,5 +47,5 @@ footer{flex-direction:column;gap:14px}h2{font-size:36px}
 .theatre-years{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:flex-start;font-weight:bold;margin:28px 0}
 .reading [id]{scroll-margin-top:24px}
 .reading article>a{font-size:16px;font-weight:bold}
-@media(max-width:580px){.theatre-years{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}.theatre-years a{padding:8px 0}}
+@media(max-width:580px){.theatre-years{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.theatre-years a{padding:8px 0}}
 .reading #the-father img{max-height: min(75vh,640px);width:auto;height:auto}
