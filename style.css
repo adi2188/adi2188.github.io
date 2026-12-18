@@ -47,4 +47,4 @@ footer{flex-direction:column;gap:14px}h2{font-size:36px}
 .theatre-years{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:flex-start;font-weight:bold;margin:28px 0}
 .reading [id]{scroll-margin-top:24px}
 .reading article>a{font-size:16px;font-weight:bold}
-#earlier{border-top:1px solid #d7d8ce;padding-top:32px;color:#865438}
+@media(max-width:580px){.theatre-years{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}.theatre-years a{padding:8px 0}}
