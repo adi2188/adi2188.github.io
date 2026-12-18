@@ -1,0 +1,10 @@
+{% for file in site.static_files %}
+  {% assign stem = file.path | remove: file.extname %}
+  {% assign extension = file.extname | downcase %}
+  {% if stem == include.path %}
+    {% if extension == '.png' or extension == '.jpg' or extension == '.jpeg' or extension == '.webp' %}
+      <img loading="lazy" src="{{ file.path | escape }}" alt="{{ include.alt | escape }}">
+      {% break %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
