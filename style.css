@@ -30,7 +30,7 @@ header a,footer a,.card,.directory a{text-decoration:none}
 h1,h2,.logo,.directory a{color:var(--sky)}
 .directory a:hover,.location svg,.directory .arrow{color:var(--accent)}
 .arrow{width:.82em;height:.82em;flex:none}
-.directory a{gap:12px}
+.directory a{gap:12px;text-wrap:balance}
 .hero{padding:64px 0 74px;gap:6%}
 .hero img{width:40%;aspect-ratio:1;object-fit:cover;object-position:59% center;border-radius:50% 50% 12px 12px}
 .location{display:flex;align-items:center;gap:7px;color:var(--link);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.6px}
