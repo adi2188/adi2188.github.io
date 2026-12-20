@@ -1,0 +1,31 @@
+<svg aria-hidden="true" viewBox="0 0 600 280" fill="none">
+  <defs>
+    <path id="thread" d="M38 165 C160 174 170 4 308 139 S495 145 625 108"/>
+    <g id="cells">
+      <rect width="44" height="44" rx="5"/>
+      <rect x="48" width="44" height="44" rx="5"/>
+      <rect x="96" width="44" height="44" rx="5"/>
+      <rect x="144" width="44" height="44" rx="5"/>
+      <rect x="192" width="44" height="44" rx="5"/>
+    </g>
+  </defs>
+  <g opacity=".55" stroke-width=".8">
+    {% for i in (0..21) %}
+    <use href="#thread" transform="rotate({{ i | minus: 11 }} 308 139)"/>
+    {% endfor %}
+  </g>
+  <g transform="translate(205 22)" fill="#075681" stroke-width="1.6">
+    <rect y="96" width="44" height="44" rx="5"/>
+    <rect x="96" y="96" width="44" height="44" rx="5"/>
+    <use href="#cells" transform="translate(92 0) rotate(90)"/>
+    <use href="#cells" transform="translate(188 0) rotate(90)"/>
+    <g fill="#ffab95" stroke="none">
+      <rect x="48" y="96" width="44" height="44" rx="5"/>
+      <rect x="144" y="96" width="44" height="44" rx="5"/>
+    </g>
+    <g lang="mr" text-anchor="middle" font-size="26" font-weight="600" stroke="none" fill="#ffb6a3">
+      <text x="22" y="128">श</text><text x="70" y="128" fill="#063957">ब्द</text>
+      <text x="118" y="128">को</text><text x="166" y="128" fill="#063957">डे</text>
+    </g>
+  </g>
+</svg>

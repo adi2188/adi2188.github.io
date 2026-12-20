@@ -79,3 +79,8 @@ footer{flex-direction:column;gap:14px}h2{font-size:36px}
 .reading article>a{font-size:16px;font-weight:bold}
 @media(max-width:580px){.theatre-years{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.theatre-years a{padding:8px 0}}
 .reading #the-father img{max-height: min(75vh,640px);width:auto;height:auto}
+.card h3[lang="mr"]{font-size:clamp(34px,4.8vw,56px);line-height:1.35;letter-spacing:normal;font-weight:600}
+.card .levels{display:block;margin-top:9px;line-height:1.6}
+.card .levels+strong{margin-top:18px}
+@media(min-width:721px){.card>div{max-width:49%}}
+@media(max-width:720px){.card h3[lang="mr"]{font-size:clamp(30px,9vw,50px)}}
