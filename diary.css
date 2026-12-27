@@ -66,3 +66,8 @@
 .journal h2{font-family:Georgia,serif;margin:16px auto 26px;max-width:85%}
 .journal img{border:6px solid var(--paper);box-shadow:0 2px 12px #032f5326}
 .journal article:lang(hi)>div{display:inline-block;text-align:left;max-width:100%}
+.journal .prose{
+  text-align:left;
+  font:clamp(17px,2vw,20px)/1.95 "Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+.journal .prose+a{font:600 15px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif}
