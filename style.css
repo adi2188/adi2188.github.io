@@ -22,19 +22,17 @@
 body{margin:auto;width:min(88%,1080px);background:var(--paper);color:var(--ink);font:17px/1.6 "Helvetica Neue",Helvetica,Arial,sans-serif}
 a{color:var(--link);text-underline-offset:5px}
 a:hover{color:var(--accent)}
-header,footer,nav,.hero,.card,.directory a{display:flex;align-items:center;justify-content:space-between}
+header,footer,nav,.hero,.card{display:flex;align-items:center;justify-content:space-between}
 header,footer{padding:20px 0;border-bottom:1px solid var(--line)}
 nav{gap:clamp(13px,3vw,42px);font-size:15px}
-header a,footer a,.card,.directory a{text-decoration:none}
+header a,footer a,.card{text-decoration:none}
 .logo{font-size:36px;font-weight:700;letter-spacing:-.065em}
-h1,h2,.logo,.directory a{color:var(--sky)}
-.directory a:hover,.location svg,.directory .arrow{color:var(--accent)}
+h1,h2,.logo{color:var(--sky)}
 .arrow{width:.82em;height:.82em;flex:none}
-.directory a{gap:12px;text-wrap:balance}
 .hero{padding:64px 0 74px;gap:6%}
 .hero img{width:40%;aspect-ratio:1;object-fit:cover;object-position:59% center;border-radius:50% 50% 12px 12px}
 .location{display:flex;align-items:center;gap:7px;color:var(--link);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.6px}
-h1,h2,h3,.directory a{font-size:42px;font-weight:500;line-height:1.1;letter-spacing:-.04em}
+h1,h2,h3{font-size:42px;font-weight:500;line-height:1.1;letter-spacing:-.04em}
 h1{font-size:clamp(50px,7vw,90px);margin:20px 0}
 .hero h1{font-size:clamp(74px,9vw,122px);font-weight:600;letter-spacing:-.065em;line-height:.96}
 .hero p{max-width:485px;color:var(--ink);margin:26px 0 18px;font-size:18px}
@@ -49,12 +47,6 @@ h3{font-size:60px;margin:0 0 6px}
 .card>svg{stroke:#ffab95}
 .card strong{display:block;margin-top:30px;text-decoration:underline;text-underline-offset:5px}
 small{font-size:13px;color:#d6efff}
-.directory{display:grid;grid-template-columns:34% 1fr;padding:32px 0;align-items:baseline}
-.directory h2{margin:0}
-.directory a{font-size:28px;padding:18px 0}
-.directory a+a{border-top:1px solid var(--line)}
-.directory a:first-child{padding-top:0}
-.directory a:last-child{padding-bottom:0}
 footer{font-size:15px;padding:32px 0}
 .reading{max-width:760px;margin:65px auto;overflow-wrap:anywhere;line-height:1.8}
 .reading img{display:block;max-width:100%;margin:28px auto}
@@ -63,9 +55,6 @@ footer{font-size:15px;padding:32px 0}
 hr,article{border:none;border-top:1px solid var(--line);margin:34px 0}
 hr:has(+hr){display:none}
 @media(max-width:720px){
-.directory{display:block;padding:26px 0}
-.directory h2{margin-bottom:22px}
-.directory a{font-size:22px;padding:15px 0}
 nav{font-size:13px}.logo{font-size:28px}
 .hero{flex-direction:column-reverse;align-items:start;padding:30px 0;gap:22px}
 .hero img{width:100%;aspect-ratio:2.3;border-radius:14px}
@@ -84,3 +73,15 @@ footer{flex-direction:column;gap:14px}h2{font-size:36px}
 .card .levels+strong{margin-top:18px}
 @media(min-width:721px){.card>div{max-width:49%}}
 @media(max-width:720px){.card h3[lang="mr"]{font-size:clamp(30px,9vw,50px)}}
+
+.directory{padding-bottom:16px}
+.directory .card{min-height:clamp(164px,18vw,216px);box-sizing:border-box}
+.directory .card h3{font-size:clamp(30px,4vw,48px);margin:0;text-wrap:balance}
+.directory .arrow{color:#ffab95;width:.58em;height:.58em;vertical-align:.1em}
+.card:focus-visible{outline:3px solid var(--sky);outline-offset:4px}
+@media(max-width:720px){
+  .directory .card{padding:24px 24px 12px}
+  .directory .card h3{font-size:clamp(26px,7vw,36px)}
+  .directory .card>svg{max-width:360px;margin:6px auto 0}
+}
+@media(min-width:721px){.directory .card>svg{width:49%;right:1.5%}}

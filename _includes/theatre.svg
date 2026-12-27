@@ -1,0 +1,12 @@
+<svg aria-hidden="true" viewBox="0 0 600 210" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+<g id="beam">
+  <path d="M178 48L198 30L382 169H244Z" fill="#ffab95" fill-opacity=".12" stroke="none"/>
+  {% for i in (0..20) %}
+  <path d="M{{ i | plus: 178 }} {{ 48 | minus: i }}L{{ i | times: 7 | plus: 244 }} 169" opacity=".55" stroke-width="1"/>
+  {% endfor %}
+  <path d="M175 51L151 27L173 5L197 29Z" fill="#ffab95"/>
+</g>
+<use href="#beam" transform="translate(620 0) scale(-1 1)"/>
+<ellipse cx="310" cy="170" rx="110" ry="13" fill="#ffab95" fill-opacity=".45"/>
+<ellipse cx="310" cy="170" rx="153" ry="22" opacity=".45"/>
+</svg>

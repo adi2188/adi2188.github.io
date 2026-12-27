@@ -1,0 +1,9 @@
+<svg aria-hidden="true" viewBox="0 0 600 210" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+<path d="M163 72V166Q235 146 310 185Q385 146 457 166V72" stroke-width="3"/>
+<g id="folio">
+  {% for i in (0..15) %}
+  <path transform="rotate({{ i | times: 2 }} 310 176)" d="M310 176Q253 137 176 149V55Q245 43 310 91Z" stroke-width="1.25"/>
+  {% endfor %}
+</g>
+<use href="#folio" transform="translate(620 0) scale(-1 1)"/>
+</svg>

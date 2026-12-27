@@ -1,0 +1,10 @@
+<svg aria-hidden="true" viewBox="0 0 600 210" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+<path d="M50 173Q95 145 150 168T255 175C288 163 299 158 277 149S210 186 264 184S377 132 525 173" stroke-width="2.5"/>
+<g transform="translate(257 175) rotate(-31)">
+  <path d="M0 0Q85 -26 260 -4" stroke-width="4"/>
+  {% for i in (0..25) %}
+  <path transform="translate({{ i | times: 7 }} 0)" d="M37 -9Q62 -60 93 -43M37 -8Q68 22 91 19" stroke-width="1.6"/>
+  {% endfor %}
+  <path d="M208 -44Q254 -42 280 -12Q252 25 208 19L260 -4Z" fill="#ffab95"/>
+</g>
+</svg>
