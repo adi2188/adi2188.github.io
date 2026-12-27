@@ -1,6 +1,5 @@
 .diary{
   --wash:color-mix(in srgb,var(--sky) 5%,var(--paper));
-  --rule:color-mix(in srgb,var(--line) 55%,transparent);
   max-width:880px;
   margin:clamp(32px,6vw,72px) auto;
   counter-reset:folio;
@@ -34,10 +33,6 @@
   --gutter:clamp(24px,5vw,56px);
   padding-left:calc(var(--gutter) + clamp(14px,3vw,38px));
   border-radius:4px 16px 16px 4px;
-  background:
-    linear-gradient(var(--rule) 1px,transparent 1px) 0 0/18px 18px,
-    linear-gradient(90deg,var(--rule) 1px,transparent 1px) 0 0/18px 18px,
-    var(--paper);
 }
 .notebook article::before{
   content:"";
