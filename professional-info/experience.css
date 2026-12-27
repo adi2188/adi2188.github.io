@@ -31,3 +31,6 @@ article{display:grid;grid-template-columns:34% 1fr;gap:4%;align-items:start;marg
 }
 @media(max-width:820px),(max-height:600px){.position{position:static}}
 h3{font-size:clamp(21px,2.2vw,26px);line-height:1.23;letter-spacing:-.025em;font-weight:600;color:var(--ink)}
+.details strong{font-size:inherit;color:var(--link);font-weight:600}
+.details p+ul{margin-top:20px}
+article[id]{scroll-margin-top:24px}
