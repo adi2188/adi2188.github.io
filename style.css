@@ -77,7 +77,6 @@ footer{flex-direction:column;gap:14px}h2{font-size:36px}
 .directory{padding-bottom:16px}
 .directory .card{min-height:clamp(164px,18vw,216px);box-sizing:border-box}
 .directory .card h3{font-size:clamp(30px,4vw,48px);margin:0;text-wrap:balance}
-.directory .arrow{color:#ffab95;width:.58em;height:.58em;vertical-align:.1em}
 .card:focus-visible{outline:3px solid var(--sky);outline-offset:4px}
 @media(max-width:720px){
   .directory .card{padding:24px 24px 12px}
