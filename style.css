@@ -30,11 +30,10 @@ header a,footer a,.card{text-decoration:none}
 h1,h2,.logo{color:var(--sky)}
 .arrow{width:.82em;height:.82em;flex:none}
 .hero{padding:64px 0 74px;gap:6%}
-.hero img{width:40%;aspect-ratio:1;object-fit:cover;object-position:59% center;border-radius:50% 50% 12px 12px}
 .location{display:flex;align-items:center;gap:7px;color:var(--link);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.6px}
 h1,h2,h3{font-size:42px;font-weight:500;line-height:1.1;letter-spacing:-.04em}
 h1{font-size:clamp(50px,7vw,90px);margin:20px 0}
-.hero h1{font-size:clamp(74px,9vw,122px);font-weight:600;letter-spacing:-.065em;line-height:.96}
+.hero h1{font-size:clamp(64px,9vw,122px);font-weight:600;letter-spacing:-.065em;line-height:.96}
 .hero p{max-width:485px;color:var(--ink);margin:26px 0 18px;font-size:18px}
 .contact,strong{font-weight:bold;font-size:15px}
 #projects,.directory,footer{border-top:1px solid var(--line)}
@@ -57,7 +56,6 @@ hr:has(+hr){display:none}
 @media(max-width:720px){
 nav{font-size:13px}.logo{font-size:28px}
 .hero{flex-direction:column-reverse;align-items:start;padding:30px 0;gap:22px}
-.hero img{width:100%;aspect-ratio:2.3;border-radius:14px}
 .hero h1{font-size:18vw}.hero p{font-size:16px}
 .card{padding:24px;display:block}.card>svg{position:static;width:100%;transform:none;display:block;margin-bottom:-15px}
 footer{flex-direction:column;gap:14px}h2{font-size:36px}
@@ -67,7 +65,7 @@ footer{flex-direction:column;gap:14px}h2{font-size:36px}
 .reading [id]{scroll-margin-top:24px}
 .reading article>a{font-size:16px;font-weight:bold}
 @media(max-width:580px){.theatre-years{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.theatre-years a{padding:8px 0}}
-.reading #the-father img{max-height: min(75vh,640px);width:auto;height:auto}
+.reading #the-father img,.reading #acting-workshop img{max-height: min(75vh,640px);width:auto;height:auto}
 .card h3[lang="mr"]{font-size:clamp(34px,4.8vw,56px);line-height:1.35;letter-spacing:normal;font-weight:600}
 .card .levels{display:block;margin-top:9px;line-height:1.6}
 .card .levels+strong{margin-top:18px}
@@ -84,3 +82,13 @@ footer{flex-direction:column;gap:14px}h2{font-size:36px}
   .directory .card>svg{max-width:360px;margin:6px auto 0}
 }
 @media(min-width:721px){.directory .card>svg{width:49%;right:1.5%}}
+
+.portraits{position:relative;flex:none;width:47%;aspect-ratio:1.12;margin:0}
+.portraits img{position:absolute;object-fit:cover;display:block}
+.airbnb{width:74%;height:96%;top:0;border-radius:50% 50% 6% 6% / 43% 43% 5% 5%}
+.portrait,.outdoors{right:0;border:clamp(4px,.55vw,8px) solid var(--paper)}
+.portrait{width:34%;aspect-ratio:1;top:10%;border-radius:50%}
+.outdoors{width:42%;height:40%;bottom:0;object-position:60% center;border-radius:16% 16% 50% 50% / 18% 18% 56% 56%}
+@media(max-width:720px){
+  .portraits{width:min(100%,420px);align-self:center}
+}
