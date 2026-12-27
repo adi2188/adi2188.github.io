@@ -1,10 +1,9 @@
-<svg aria-hidden="true" viewBox="0 0 600 210" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-<g transform="translate(310 105)">
-  {% for i in (0..14) %}
-  <ellipse rx="161" ry="53" transform="rotate({{ i | times: 3 | minus: 21 }})" opacity=".62" stroke-width="1.2"/>
-  {% endfor %}
-  <path d="M-15 22C-15 6 -34 3 -34 -16A34 34 0 1 1 34 -16C34 3 15 6 15 22Z" fill="#ffab95"/>
-  <path d="M0 22V-4L-12 -16M0 -4L12 -16" stroke="#075681" stroke-width="4"/>
-  <path d="M-13 30H13M-10 38H10M-4 46H4" stroke-width="4"/>
-</g>
+<svg aria-hidden="true" viewBox="0 0 600 210" fill="none" stroke-linecap="round">
+  <path id="brace" d="M146 30C90 30 147 105 89 105C147 105 90 180 146 180" stroke-width="6"/>
+  <use href="#brace" transform="translate(600 0) scale(-1 1)"/>
+  <g stroke-width="2.2">
+    {% for i in (0..8) %}
+    <path transform="rotate({{ i | times: 2 | minus: 8 }} 300 105)" d="M300 105C448 -62 448 272 300 105S152 272 300 105Z"/>
+    {% endfor %}
+  </g>
 </svg>

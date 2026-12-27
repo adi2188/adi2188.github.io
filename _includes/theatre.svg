@@ -1,12 +1,19 @@
-<svg aria-hidden="true" viewBox="0 0 600 210" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-<g id="beam">
-  <path d="M178 48L198 30L382 169H244Z" fill="#ffab95" fill-opacity=".12" stroke="none"/>
-  {% for i in (0..20) %}
-  <path d="M{{ i | plus: 178 }} {{ 48 | minus: i }}L{{ i | times: 7 | plus: 244 }} 169" opacity=".55" stroke-width="1"/>
-  {% endfor %}
-  <path d="M175 51L151 27L173 5L197 29Z" fill="#ffab95"/>
-</g>
-<use href="#beam" transform="translate(620 0) scale(-1 1)"/>
-<ellipse cx="310" cy="170" rx="110" ry="13" fill="#ffab95" fill-opacity=".45"/>
-<ellipse cx="310" cy="170" rx="153" ry="22" opacity=".45"/>
+<svg aria-hidden="true" viewBox="0 0 600 210" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(-32 0) rotate(-12 157 112)">
+    <path d="M110 52H201V177H110ZM120 42H211V166"/>
+    <path d="M137 74H174M127 95H185M127 109H171M127 134H185M127 148H162"/>
+    <path d="M172 158L175 141L223 81L233 89L186 149Z" fill="#ffab95" stroke="#075681" stroke-width="2"/>
+  </g>
+  <g transform="translate(257 91) rotate(-17)">
+    <path d="M-57 -63Q0 -41 57 -63V-10C57 70 0 86 0 86S-57 70 -57 -10Z" fill="#075681"/>
+    <path d="M-42 -6Q-26 -29 -9 -14Q-23 -9 -42 -6M42 -6Q26 -29 9 -14Q23 -9 42 -6M-28 47Q0 -2 28 47Q0 31 -28 47" fill="#ffab95"/>
+  </g>
+  <g transform="translate(333 109) rotate(15)">
+    <path d="M-56 -64Q0 -43 56 -64V-12Q56 61 0 83Q-56 61 -56 -12Z" fill="#ffab95" stroke="#075681" stroke-width="5"/>
+    <path d="M-42 -20Q-25 -29 -9 -7Q-34 -2 -42 -20M42 -20Q25 -29 9 -7Q34 -2 42 -20M-32 12Q0 35 32 12Q0 77 -32 12" fill="#075681" stroke="none"/>
+  </g>
+  <g stroke-width="5">
+    <path d="M427 43L436 118L505 181M513 43L504 118L435 181M417 96H443M497 96H523M421 96L435 120H505L519 96"/>
+    <path d="M429 54Q470 63 511 54L508 82Q470 89 432 82Z" fill="#ffab95"/>
+  </g>
 </svg>
