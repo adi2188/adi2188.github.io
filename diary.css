@@ -1,0 +1,73 @@
+.diary{
+  --wash:color-mix(in srgb,var(--sky) 5%,var(--paper));
+  --rule:color-mix(in srgb,var(--line) 55%,transparent);
+  max-width:880px;
+  margin:clamp(32px,6vw,72px) auto;
+  counter-reset:folio;
+}
+.diary h1{font-size:clamp(38px,7vw,74px)}
+.diary article{
+  counter-increment:folio;
+  position:relative;
+  padding:clamp(28px,5vw,58px) clamp(18px,5vw,64px) 24px;
+  border:1px solid var(--line);
+  background:var(--paper);
+  box-shadow:0 3px var(--wash),0 4px var(--line),0 14px 36px #032f5310;
+  margin:36px 0 48px;
+}
+.diary time,.diary article::after{
+  display:block;
+  color:var(--accent);
+  font:600 13px/1.5 ui-monospace,monospace;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+.diary article::after{
+  content:counter(folio,decimal-leading-zero);
+  margin-top:32px;
+  color:var(--link);
+  text-align:right;
+  background:linear-gradient(var(--line),var(--line)) left center / calc(100% - 36px) 1px no-repeat;
+}
+.diary h2{font-size:clamp(26px,4vw,40px);line-height:1.2;margin:10px 0 24px;text-wrap:balance}
+.notebook article{
+  --gutter:clamp(24px,5vw,56px);
+  padding-left:calc(var(--gutter) + clamp(14px,3vw,38px));
+  border-radius:4px 16px 16px 4px;
+  background:
+    linear-gradient(var(--rule) 1px,transparent 1px) 0 0/18px 18px,
+    linear-gradient(90deg,var(--rule) 1px,transparent 1px) 0 0/18px 18px,
+    var(--paper);
+}
+.notebook article::before{
+  content:"";
+  position:absolute;
+  inset:0 auto 0 -9px;
+  width:calc(var(--gutter) + 9px);
+  border-right:1px solid color-mix(in srgb,var(--accent) 45%,transparent);
+  background:
+    radial-gradient(ellipse 12px 2px at 12px 50%,var(--link) 90%,transparent),
+    radial-gradient(circle at 22px 50%,var(--line) 6px,transparent 7px);
+  background-size:100% 36px;
+  background-repeat:no-repeat round;
+  background-position:center;
+}
+.journal{text-align:center;max-width:800px}
+.journal h1,.journal h2{letter-spacing:normal;line-height:1.45}
+.journal article{
+  border-radius:4px 18px 18px 4px;
+  background:linear-gradient(90deg,var(--wash),var(--paper) 5%);
+  border-left:5px double var(--line);
+  font:20px/2 Georgia,serif;
+}
+.journal article::before{
+  content:"";
+  position:absolute;
+  top:-2px;right:7%;
+  width:clamp(16px,3vw,28px);height:clamp(42px,6vw,72px);
+  background:var(--accent);
+  clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%);
+}
+.journal h2{font-family:Georgia,serif;margin:16px auto 26px;max-width:85%}
+.journal img{border:6px solid var(--paper);box-shadow:0 2px 12px #032f5326}
+.journal article:lang(hi)>div{display:inline-block;text-align:left;max-width:100%}

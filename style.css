@@ -36,7 +36,7 @@ h1,h2,h3{font-size:42px;font-weight:500;line-height:1.1;letter-spacing:-.04em}
 h1{font-size:clamp(50px,7vw,90px);margin:20px 0}
 .hero h1{font-size:clamp(74px,9vw,122px);font-weight:600;letter-spacing:-.065em;line-height:.96}
 .hero p{max-width:485px;color:var(--ink);margin:26px 0 18px;font-size:18px}
-.email,strong{font-weight:bold;font-size:15px}
+.contact,strong{font-weight:bold;font-size:15px}
 #projects,.directory,footer{border-top:1px solid var(--line)}
 #projects{padding-bottom:55px}
 h2{margin:32px 0 26px}
