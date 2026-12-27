@@ -71,25 +71,32 @@
   font:clamp(17px,2vw,20px)/1.95 "Helvetica Neue",Helvetica,Arial,sans-serif;
 }
 
-.diary{max-width:none}
-.diary-layout{
-  display:grid;
-  grid-template-columns:minmax(0,1fr) 25%;
-  gap:5%;
-  align-items:start;
-  margin-top:36px;
+.diary{
+  --rail:clamp(214px,25vw,292px);
+  max-width:none;
+  padding-right:calc(var(--rail) + min(4vw,48px));
 }
-.posts{grid-area:1/1;min-width:0}
+.diary-layout{margin-top:36px}
 .posts article:first-child{margin-top:0}
 .contents{
-  position:sticky;
-  top:24px;
-  max-height:calc(100vh - 48px);
-  overflow:auto;
+  position:fixed;
+  top:116px;
+  right:max(6vw,50vw - 540px);
+  width:var(--rail);
+  z-index:2;
   text-align:left;
   background:var(--paper);
-  z-index:1;
 }
+#blog-panel{
+  max-height:calc(100dvh - 132px);
+  overflow:auto;
+  padding:0 12px 0 20px;
+  border-left:1px solid var(--line);
+  font:15px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+#blog-panel h2{margin:0 0 6px;font:500 28px/1.25 "Helvetica Neue",Helvetica,Arial,sans-serif}
+#blog-panel b{font-size:17px}
+#blog-panel p{margin:8px 0 18px;color:var(--ink)}
 .contents nav{display:block;counter-reset:entry}
 .contents nav::before,.contents button{
   color:var(--accent);
@@ -101,7 +108,7 @@
 .contents a{
   display:grid;
   grid-template-columns:2em 1fr;
-  padding:14px 4px;
+  padding:10px 4px;
   border-top:1px solid var(--line);
   text-decoration:none;
   font-size:16px;
@@ -115,13 +122,19 @@
 }
 .contents a:hover,.contents a[aria-current]{background:var(--wash);color:var(--accent)}
 .contents a:focus-visible{outline-offset:-2px}
-@media(max-width:900px){
-  .diary-layout{display:block;margin-top:16px}
-  .contents{position:static;margin-bottom:22px;max-height:65vh;border-bottom:1px solid var(--line)}
-  .contents:has(button:not([hidden])){position:sticky;top:0}
-  .contents button{width:100%;background:var(--paper);border:0;text-align:left;padding:14px 4px;cursor:pointer}
-  .contents button::after{content:"+";float:right;font-size:18px;line-height:1}
-  .contents button[aria-expanded=true]::after{content:"−"}
-  .contents button:not([hidden])+nav::before,.contents button[aria-expanded=false]:not([hidden])+nav{display:none}
-  .diary .posts article{scroll-margin-top:68px}
+
+@media(min-width:681px){
+  .contents button{display:none}
+  footer{padding-right:calc(clamp(214px,25vw,292px) + min(4vw,48px))}
+}
+@media(max-width:680px){
+  .diary{padding-right:0}
+  .contents{right:0;top:24%;width:auto;border:1px solid var(--line);border-radius:12px 0 0 12px;box-shadow:0 4px 18px #032f5318}
+  .contents button{writing-mode:vertical-rl;background:transparent;border:none;cursor:pointer;padding:12px 4px;font-size:11px}
+  .contents button[aria-expanded=false]:not([hidden])+#blog-panel{display:none}
+  .contents:has(button[aria-expanded=true]),.contents:has(button[hidden]){top:12px;width:min(88vw,320px)}
+  .contents button[aria-expanded=true]{writing-mode:horizontal-tb;width:100%;padding:12px 20px;text-align:left}
+  .contents button[aria-expanded=true]::after{content:"×";float:right;font-size:20px}
+  #blog-panel{max-height:calc(100dvh - 80px)}
+  .contents:has(button[hidden]){position:static;margin-bottom:20px}
 }
